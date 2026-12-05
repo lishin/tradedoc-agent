@@ -1,0 +1,64 @@
+{
+  "invoice": {
+    "number": "INV-2026-0412",
+    "date": "2026-11-02",
+    "seller": "Formosa Optoelectronics Co., Ltd.",
+    "buyer": "Nordlicht Handels GmbH",
+    "currency": "USD",
+    "incoterm": "FOB Kaohsiung",
+    "country_of_origin": "TW",
+    "items": [
+      {
+        "sku": "LED-A60-9W",
+        "description": "LED bulb A60 9W",
+        "hs_code": "6109.10.00",
+        "quantity": 12000,
+        "unit": "PCS",
+        "unit_price": 0.85,
+        "amount": 10200.0
+      },
+      {
+        "sku": "DRV-24V-60W",
+        "description": "LED driver transformer 24V 60W",
+        "hs_code": "8504.40.90",
+        "quantity": 1500,
+        "unit": "PCS",
+        "unit_price": 6.4,
+        "amount": 9000.0
+      }
+    ],
+    "total_amount": 19800.0
+  },
+  "packing_list": {
+    "invoice_number": "INV-2026-0412",
+    "consignee": "Nordlicht Handel GmbH",
+    "packages": 150,
+    "items": [
+      {
+        "sku": "LED-A60-9W",
+        "quantity": 11500,
+        "net_weight_kg": 540.0,
+        "gross_weight_kg": 612.0
+      },
+      {
+        "sku": "DRV-24V-60W",
+        "quantity": 1500,
+        "net_weight_kg": 450.0,
+        "gross_weight_kg": 495.0
+      }
+    ],
+    "total_net_weight_kg": 990.0,
+    "total_gross_weight_kg": 1107.0
+  },
+  "bill_of_lading": {
+    "number": "KHHHAM2611023",
+    "invoice_number": "INV-2026-0412",
+    "shipper": "Formosa Optoelectronics Co., Ltd.",
+    "consignee": "Baltic Freight Services AG",
+    "port_of_loading": "Kaohsiung",
+    "port_of_discharge": "Hamburg",
+    "on_board_date": "2026-11-09",
+    "packages": 148,
+    "gross_weight_kg": 1180.0
+  }
+}

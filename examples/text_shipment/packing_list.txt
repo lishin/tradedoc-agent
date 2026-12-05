@@ -1,0 +1,11 @@
+PACKING LIST
+Invoice number: INV-7731
+Consignee: Midwest Hydraulics, Inc
+Packages: 18
+
+sku    | quantity | net_weight_kg | gross_weight_kg
+GP-200 | 40       | 720           | 790
+BV-050 | 600      | 210           | 236
+
+Total net weight kg: 930
+Total gross weight kg: 1026

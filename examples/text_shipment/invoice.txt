@@ -1,0 +1,15 @@
+COMMERCIAL INVOICE
+Number: INV-7731
+Date: 2026-10-20
+Seller: Taichung Precision Machinery Co., Ltd.
+Buyer: Midwest Hydraulics Inc.
+Currency: USD
+Incoterm: CIF Los Angeles
+Country of origin: TW
+
+sku     | description            | hs_code    | quantity | unit_price | amount
+--------+------------------------+------------+----------+------------+----------
+GP-200  | Gear pump 200 bar      | 8413.60.00 | 40       | 310.00     | 12,400.00
+BV-050  | Ball valve 1/2 inch    | 8481.80.00 | 600      | 7.25       | 4,350.00
+
+Total amount: 16,570.00

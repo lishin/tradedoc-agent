@@ -1,0 +1,9 @@
+BILL OF LADING
+Number: TXGLAX26100455
+Shipper: Taichung Precision Machinery Co., Ltd.
+Consignee: TO ORDER OF FIRST COMMERCIAL BANK
+Port of loading: Taichung
+Port of discharge: Los Angeles
+On board date: 2026-10-27
+Packages: 18
+Gross weight kg: 1026
